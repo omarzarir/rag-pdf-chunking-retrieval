@@ -1,0 +1,128 @@
+NORTHBRIDGE FINANCIAL SERVICES
+EMPLOYEE POLICY MANUAL
+Version 3.2 — Effective January 2026
+
+SECTION 1: INTRODUCTION AND SCOPE
+
+This Employee Policy Manual applies to all full-time, part-time, and contract employees of
+Northbridge Financial Services ("the Company") across all office locations. It sets out the
+Company's expectations regarding conduct, working arrangements, confidentiality, and the
+protection of company and client information. Every employee is required to read this manual
+during onboarding and to acknowledge understanding of its contents in writing. Managers are
+responsible for ensuring their teams remain familiar with any updates issued during the year.
+
+This manual is reviewed annually by Human Resources in coordination with the Legal and
+Compliance departments. Employees who have questions about a specific policy should contact
+their HR business partner before taking any action that could conflict with these guidelines.
+
+SECTION 2: CODE OF CONDUCT
+
+2.1 Professional Behavior
+Employees are expected to act with honesty, integrity, and professionalism in all interactions
+with colleagues, clients, vendors, and members of the public. Discrimination, harassment, or
+retaliation of any kind will not be tolerated and may result in disciplinary action up to and
+including termination.
+
+2.2 Conflicts of Interest
+Employees must disclose any outside employment, financial interest, or personal relationship
+that could reasonably be seen to conflict with their duties at the Company. Disclosures should
+be made to the employee's manager and to Compliance using the Conflict of Interest Disclosure
+Form within ten business days of the conflict arising.
+
+2.3 Use of Company Assets
+Company equipment, including laptops, mobile devices, and software licenses, must be used
+primarily for business purposes. Limited personal use is permitted provided it does not
+interfere with job performance, violate any other policy, or expose the Company to security
+risk. Employees must not install unauthorized software on Company devices.
+
+SECTION 3: CONFIDENTIAL INFORMATION AND DATA PROTECTION
+
+3.1 Definition of Confidential Information
+Confidential Information includes, but is not limited to: client account details, personally
+identifiable information (PII), trade secrets, unpublished financial results, internal
+strategy documents, source code, and security procedures. Employees who handle Confidential
+Information must apply the "need to know" principle when sharing it with colleagues.
+
+3.2 Employee Responsibilities for Protecting Confidential Information
+Every employee is responsible for protecting Confidential Information they access in the
+course of their work. Specifically, employees must:
+
+  a) Store Confidential Information only in approved Company systems, never on personal
+     devices, personal cloud storage, or personal email accounts.
+  b) Lock their workstation whenever they step away from their desk, even briefly.
+  c) Avoid discussing client-specific or sensitive matters in public spaces, including
+     elevators, public transportation, and open-plan cafes.
+  d) Shred or securely dispose of printed documents containing Confidential Information
+     rather than placing them in ordinary waste bins.
+  e) Report any suspected loss, theft, or unauthorized disclosure of Confidential
+     Information to the Information Security team within 24 hours of discovery.
+  f) Complete annual data protection and confidentiality training and acknowledge the
+     Acceptable Use Policy each year.
+
+3.3 Client Data Handling
+Client financial data may only be accessed through approved Company applications. Exporting
+client data to spreadsheets or local files for anything other than an approved business
+process is prohibited unless specifically authorized by a manager and Compliance.
+
+SECTION 4: REMOTE AND HYBRID WORK
+
+4.1 Eligibility
+Remote and hybrid work arrangements are available to employees whose roles do not require
+continuous on-site presence, subject to manager approval. Arrangements are reviewed every
+six months.
+
+4.2 Security Requirements for Remote Work
+Employees working remotely must:
+  a) Connect to Company systems only through the corporate VPN with multi-factor
+     authentication enabled.
+  b) Use only Company-issued or Company-approved devices to access Confidential Information.
+  c) Ensure their home network uses WPA2 or WPA3 encryption and a non-default router password.
+  d) Avoid working from public Wi-Fi networks unless connected through the VPN.
+  e) Keep operating systems and security software up to date, with automatic updates enabled
+     where technically possible.
+
+4.3 Physical Workspace
+Employees working remotely should position their screens so that Confidential Information is
+not visible to household members or visitors, and should use a privacy screen where practical.
+
+SECTION 5: WORKING HOURS, LEAVE, AND BENEFITS
+
+5.1 Standard Working Hours
+Standard working hours are 9:00 AM to 5:30 PM, Monday through Friday, with a one-hour unpaid
+lunch break. Flexible start times between 7:30 AM and 10:00 AM are available with manager
+approval, provided core hours of 10:00 AM to 4:00 PM are maintained.
+
+5.2 Annual Leave
+Full-time employees accrue 22 days of annual leave per calendar year, increasing to 25 days
+after three years of continuous service. Leave requests should be submitted through the HR
+portal at least ten business days in advance where possible.
+
+5.3 Sick Leave
+Employees are entitled to 12 days of paid sick leave per year. A medical certificate is
+required for absences exceeding three consecutive working days.
+
+SECTION 6: DISCIPLINARY PROCEDURE
+
+6.1 Grounds for Disciplinary Action
+Violations of this manual, including breaches of the Confidential Information policy in
+Section 3, may result in disciplinary action ranging from a verbal warning to summary
+dismissal, depending on severity, intent, and prior conduct history.
+
+6.2 Serious Misconduct
+Serious misconduct, including deliberate disclosure of Confidential Information to
+unauthorized parties, accessing client data without a legitimate business reason, or
+circumventing security controls, will normally result in immediate suspension pending
+investigation and may lead to termination without notice.
+
+6.3 Reporting Concerns
+Employees who witness a potential policy violation are encouraged to report it through their
+manager, HR, or the confidential Ethics Hotline. Retaliation against anyone who raises a
+concern in good faith is strictly prohibited.
+
+SECTION 7: ACKNOWLEDGMENT
+
+By continuing employment with Northbridge Financial Services, employees acknowledge that they
+have read, understood, and agree to comply with this Employee Policy Manual and any policies
+it references, including the Information Security Policy and the Business Continuity Plan.
+
+END OF DOCUMENT — Employee Policy Manual v3.2

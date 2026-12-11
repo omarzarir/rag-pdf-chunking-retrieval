@@ -1,0 +1,4 @@
+This file is populated automatically by main.py (and by running notebook cells 15-18) every
+time a question is answered end-to-end -- it requires Azure OpenAI credentials configured in
+.env. It is intentionally empty in the submitted project until you run the pipeline yourself,
+per the course brief's instruction not to fabricate execution results.

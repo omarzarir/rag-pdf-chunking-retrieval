@@ -1,0 +1,141 @@
+NORTHBRIDGE FINANCIAL SERVICES
+INFORMATION SECURITY POLICY
+Version 2.4 — Effective March 2026
+
+SECTION 1: PURPOSE AND SCOPE
+
+This Information Security Policy defines the minimum security requirements for protecting
+Northbridge Financial Services' information assets, including client data, employee data,
+proprietary systems, and infrastructure. It applies to all employees, contractors, and third
+parties who access Company systems, regardless of location or device.
+
+This policy operates alongside the Employee Policy Manual and the Business Continuity and
+Disaster Recovery Report. Where a conflict exists between documents, the stricter control
+applies unless otherwise directed by the Chief Information Security Officer (CISO).
+
+SECTION 2: PASSWORD AND AUTHENTICATION REQUIREMENTS
+
+2.1 Password Requirements
+All Company accounts must use passwords that meet the following minimum requirements:
+
+  a) Minimum length of 14 characters for standard user accounts and 20 characters for
+     privileged/administrative accounts.
+  b) Passwords must include at least three of the following four character types: uppercase
+     letters, lowercase letters, numbers, and special characters.
+  c) Passwords must not reuse any of the employee's last 12 passwords.
+  d) Passwords must be changed at least every 90 days for privileged accounts and every 180
+     days for standard accounts.
+  e) Passwords must not contain the employee's username, full name, or easily guessable
+     personal information such as birthdates.
+  f) Default vendor passwords must be changed before any system is placed into production.
+
+2.2 Multi-Factor Authentication (MFA)
+Multi-factor authentication is mandatory for:
+  a) All remote access to Company systems, including VPN and cloud applications.
+  b) All privileged and administrative accounts, without exception.
+  c) Access to systems storing or processing client financial data.
+  d) Email accounts accessed from outside the corporate network.
+
+Acceptable MFA methods include hardware security keys, authenticator applications generating
+time-based one-time passwords (TOTP), and Company-approved push notification approval. SMS-based
+MFA is discouraged for privileged accounts due to SIM-swapping risk and may only be used as a
+fallback method for standard accounts.
+
+2.3 Account Lockout
+Accounts will be automatically locked after 5 consecutive failed login attempts within a
+15-minute window. Locked accounts require verification through the IT Service Desk or an
+automated self-service password reset tool before access is restored.
+
+SECTION 3: ACCESS CONTROL
+
+3.1 Principle of Least Privilege
+Access to systems and data is granted strictly according to the principle of least privilege.
+Employees are granted only the access required to perform their current role, and access must
+be reviewed by the employee's manager at least every six months.
+
+3.2 Privileged Access Management
+Administrative credentials must be stored in the Company's approved Privileged Access
+Management (PAM) vault. Shared administrative accounts are prohibited except where a system
+technically cannot support individual accounts, in which case use must be logged and reviewed.
+
+3.3 Access Revocation
+Access to all Company systems must be revoked within 4 hours of an employee's termination and
+within 24 hours of a role change that no longer requires the previous access.
+
+SECTION 4: REMOTE ACCESS SECURITY CONTROLS
+
+4.1 VPN Requirements
+Remote access to internal Company systems is permitted only through the corporate VPN with
+MFA enforced at connection time. Split tunneling is disabled by default on Company-managed VPN
+clients.
+
+4.2 Endpoint Requirements
+Devices used for remote access must have Company-managed endpoint detection and response (EDR)
+software installed, full-disk encryption enabled, and a screen lock configured to activate
+after no more than 10 minutes of inactivity.
+
+4.3 Prohibited Remote Access Practices
+Employees must not:
+  a) Disable or attempt to bypass VPN, MFA, or endpoint security controls.
+  b) Access Company systems from personal, unmanaged devices, except through the
+     Company-approved secure browser portal for limited, read-only use cases.
+  c) Use remote desktop software not approved by IT to access Company systems.
+  d) Connect to Company systems from public or untrusted Wi-Fi networks without the VPN
+     active.
+
+SECTION 5: INCIDENT RESPONSE PROCEDURE
+
+5.1 Definition of a Security Incident
+A security incident is any event that compromises, or is suspected to compromise, the
+confidentiality, integrity, or availability of Company information assets. This includes
+malware infections, unauthorized access, lost or stolen devices, phishing compromises, and
+suspected data breaches.
+
+5.2 Reporting an Incident
+Any employee who suspects a security incident must report it immediately to the Information
+Security team via the internal Security Hotline or the incident@ mailbox, and must not attempt
+to investigate or remediate the issue independently. Employees should preserve evidence by
+avoiding shutdown or reboot of affected systems unless instructed to do so.
+
+5.3 Incident Response Stages
+The Company's incident response procedure follows five stages:
+  1. Identification — confirming that a security incident has occurred and assessing scope.
+  2. Containment — isolating affected systems to prevent further compromise, which may
+     include network isolation, disabling compromised accounts, and revoking active sessions.
+  3. Eradication — removing the root cause, such as malware, unauthorized access, or a
+     vulnerable configuration.
+  4. Recovery — restoring affected systems from clean, verified backups and returning them
+     to normal operation under enhanced monitoring.
+  5. Post-Incident Review — conducting a root-cause analysis, documenting lessons learned,
+     and updating controls to prevent recurrence.
+
+5.4 Regulatory Notification
+Where a confirmed incident involves client personal or financial data, the Compliance and
+Legal teams must be notified within 4 hours so that applicable regulatory notification
+timelines, including those under CERT-In guidelines, can be met.
+
+SECTION 6: DATA CLASSIFICATION AND HANDLING
+
+6.1 Classification Levels
+Company data is classified into four levels: Public, Internal, Confidential, and Restricted.
+Client financial records and authentication credentials are always classified as Restricted.
+
+6.2 Encryption Requirements
+Restricted and Confidential data must be encrypted at rest using AES-256 or equivalent, and
+in transit using TLS 1.2 or higher. Removable media containing Confidential or Restricted data
+must be encrypted and approved by Information Security prior to use.
+
+SECTION 7: SECURITY AWARENESS AND TRAINING
+
+All employees must complete security awareness training within 30 days of hire and annually
+thereafter. Training covers phishing recognition, password hygiene, social engineering, and
+incident reporting. Employees who fail two consecutive phishing simulation exercises are
+required to complete supplemental training.
+
+SECTION 8: POLICY ENFORCEMENT
+
+Violations of this Information Security Policy will be handled under the disciplinary
+procedure set out in Section 6 of the Employee Policy Manual. Deliberate circumvention of
+security controls is treated as serious misconduct.
+
+END OF DOCUMENT — Information Security Policy v2.4

@@ -1,0 +1,197 @@
+(.venv) PS C:\Users\User\Desktop\TEST3\Syed_Omar_Zarir_RAG_Project (1)> python main.py
+==================================================
+RAG PDF RETRIEVAL PIPELINE
+==================================================
+
+Loading documents...
+
+  Loaded business_continuity_report.pdf: 3 page(s)
+  Loaded customer_support_faq.pdf: 1 page(s)
+  Loaded employee_policy.pdf: 3 page(s)
+  Loaded information_security_policy.pdf: 4 page(s)
+
+Creating chunks...
+
+========== CHUNKING ANALYSIS ==========
+Documents loaded:    4
+Pages processed:     11
+Total chunks:        29
+Average chunk size:  832.2 characters
+Minimum chunk size:  50 characters
+Maximum chunk size:  997 characters
+Chunks per source:
+  - business_continuity_report.pdf: 9
+  - customer_support_faq.pdf: 2
+  - employee_policy.pdf: 8
+  - information_security_policy.pdf: 10
+========================================
+
+Creating embeddings and building FAISS vectorstore...
+Vectorstore saved to: C:\Users\User\Desktop\TEST3\Syed_Omar_Zarir_RAG_Project (1)\vectorstore
+
+Running sample query:
+> What are the password requirements mentioned in the information security policy?
+
+Top matching chunks:
+
+[1] information_security_policy.pdf, page 1 (distance: 0.6755)
+    a) Minimum length of 14 characters for standard user accounts and 20 characters for privileged/administrative accounts. b) Passwords must include at least three of the following four character types: uppercase letters, lowercase letters, numbers, and special characters. c) Passwords must not reuse a...
+
+[2] information_security_policy.pdf, page 1 (distance: 0.7208)
+    NORTHBRIDGE FINANCIAL SERVICES Information Security Policy SECTION 1: PURPOSE AND SCOPE This Information Security Policy defines the minimum security requirements for protecting Northbridge Financial Services' information assets, including client data, employee data, proprietary systems, and infrast...
+
+[3] information_security_policy.pdf, page 3 (distance: 0.8048)
+    using TLS 1.2 or higher. Removable media containing Confidential or Restricted data must be encrypted and approved by Information Security prior to use. SECTION 7: SECURITY AWARENESS AND TRAINING All employees must complete security awareness training within 30 days of hire and annually thereafter. ...
+
+Answer:
+The Information Security Policy says passwords must meet these requirements:
+
+- Minimum length of 14 characters for standard user accounts and 20 characters for privileged/administrative accounts. [Source: information_security_policy.pdf, page 1]
+- Include at least three of these four character types: uppercase letters, lowercase letters, numbers, and special characters. [Source: information_security_policy.pdf, page 1]
+- Not reuse any of the employee's last 12 passwords. [Source: information_security_policy.pdf, page 1]
+- Be changed at least every 90 days for privileged accounts and every 180 days for standard accounts. [Source: information_security_policy.pdf, page 1]
+- Not contain the employee's username, full name, or easily guessable personal information such as birthdates. [Source: information_security_policy.pdf, page 1]
+- Default vendor passwords must be changed before any system is placed into production. [Source: information_security_policy.pdf, page 1]
+
+==================================================
+Interactive mode -- ask further questions about the loaded PDFs.
+Type 'exit' to quit.
+==================================================
+
+Enter your question: What is the organization's incident response procedure?
+Top matching chunks:
+
+[1] information_security_policy.pdf, page 3 (distance: 0.7488)
+    Any employee who suspects a security incident must report it immediately to the Information Security team via the internal Security Hotline or the incident@ mailbox, and must not attempt to investigate or remediate the issue independently. Employees should preserve evidence by avoiding shutdown or r...
+
+[2] business_continuity_report.pdf, page 3 (distance: 0.9149)
+    incident response section. SECTION 7: TESTING AND MAINTENANCE 7.1 Tabletop Exercises The CMT conducts a tabletop exercise twice per year, simulating scenarios such as a ransomware attack, a data center outage, and loss of a primary office location. 7.2 Full Failover Test A full failover test of Tier...
+
+[3] information_security_policy.pdf, page 2 (distance: 0.9574)
+    without the VPN active. SECTION 5: INCIDENT RESPONSE PROCEDURE 5.1 Definition of a Security Incident A security incident is any event that compromises, or is suspected to compromise, the confidentiality, integrity, or availability of Company information assets. This includes malware infections, unau...
+
+Answer:
+The company's incident response procedure follows five stages:
+1. Identification — confirming that a security incident has occurred and assessing scope.
+2. Containment — isolating affected systems to prevent further compromise, which may include network isolation, disabling compromised accounts, and revoking active sessions.
+3. Eradication — removing the root cause, such as malware, unauthorized access, or a vulnerable configuration.
+4. Recovery — restoring affected systems from clean, verified backups and returning them to normal operation under enhanced monitoring.
+5. Post-Incident Review. [Source: information_security_policy.pdf, page 3]
+
+Also, if an employee suspects a security incident, they must report it immediately to the Information Security team via the internal Security Hotline or the incident@ mailbox, and must not attempt to investigate or remediate it independently. They should preserve evidence by avoiding shutdown or reboot of affected systems unless instructed to do so. [Source: information_security_policy.pdf, page 3]
+
+Sources:
+  1. business_continuity_report.pdf — Page 3
+  2. information_security_policy.pdf — Page 2
+  3. information_security_policy.pdf — Page 3
+
+Enter your question: What are the employee responsibilities for protecting confidential information?
+Top matching chunks:
+
+[1] employee_policy.pdf, page 2 (distance: 0.4106)
+    principle when sharing it with colleagues. 3.2 Employee Responsibilities for Protecting Confidential Information Every employee is responsible for protecting Confidential Information they access in the course of their work. Specifically, employees must: a) Store Confidential Information only in appr...
+
+[2] employee_policy.pdf, page 1 (distance: 0.7577)
+    2.3 Use of Company Assets Company equipment, including laptops, mobile devices, and software licenses, must be used primarily for business purposes. Limited personal use is permitted provided it does not interfere with job performance, violate any other policy, or expose the Company to security risk...
+
+[3] information_security_policy.pdf, page 3 (distance: 0.8416)
+    using TLS 1.2 or higher. Removable media containing Confidential or Restricted data must be encrypted and approved by Information Security prior to use. SECTION 7: SECURITY AWARENESS AND TRAINING All employees must complete security awareness training within 30 days of hire and annually thereafter. ...
+
+Answer:
+Employees are responsible for protecting Confidential Information they access at work. The policy says they must:
+
+- Store Confidential Information only in approved Company systems, never on personal devices, personal cloud storage, or personal email accounts.
+- Lock their workstation whenever they step away from their desk, even briefly.
+- Avoid discussing client-specific or sensitive matters in public spaces, including elevators, public transportation, and open-plan cafes.
+- Shred or securely dispose of printed documents containing Confidential Information rather than placing them in ordinary waste bins.
+- Report any suspected loss, theft, or unauthorized disclosure of Confidential Information to the Information Security team within 24 hours of discovery.
+- Complete annual data protection and confidentiality training.
+
+[Source: employee_policy.pdf, page 2]
+
+Sources:
+  1. employee_policy.pdf — Page 1
+  2. employee_policy.pdf — Page 2
+  3. information_security_policy.pdf — Page 3
+
+Enter your question: What is the business continuity procedure?
+Top matching chunks:
+
+[1] business_continuity_report.pdf, page 2 (distance: 0.5135)
+    3.3 Business Continuity Procedure Steps The Company's business continuity procedure follows these steps once the BCP is activated: 1. Assess — the IT Recovery Lead and Incident Commander assess scope and confirm the affected systems and estimated recovery timeline. 2. Notify — the Communications Lea...
+
+[2] business_continuity_report.pdf, page 1 (distance: 0.8348)
+    2.2 Recovery Objectives Recovery Time Objective (RTO) and Recovery Point Objective (RPO) targets by system tier: Tier 1 (Critical): RTO 4 hours, RPO 15 minutes Tier 2 (Important): RTO 24 hours, RPO 4 hours Tier 3 (Standard): RTO 72 hours, RPO 24 hours The core banking platform and IAM systems are de...
+
+[3] business_continuity_report.pdf, page 3 (distance: 0.8986)
+    Cloud-hosted services use multi-availability-zone deployments as a baseline, with multi-region failover configured for Tier 1 workloads. Infrastructure-as-code templates are used to rebuild environments consistently in a recovery scenario. SECTION 6: COMMUNICATION PLAN DURING DISRUPTIONS 6.1 Interna...
+
+Answer:
+Once the BCP is activated, the business continuity procedure follows these steps:
+
+1. Assess — The IT Recovery Lead and Incident Commander assess scope and confirm affected systems and estimated recovery timeline.
+2. Notify — The Communications Lead notifies affected employees and, where applicable, clients and regulators using pre-approved communication templates.
+3. Failover — Critical systems fail over to the secondary data center or cloud region per documented runbooks, prioritizing Tier 1 systems first.
+4. Operate — The organization operates from the secondary site or in reduced-capacity mode, with manual workarounds for processes that cannot fail over automatically.
+5. Restore — Once the primary site or system is verified safe and stable, services are failed back during a scheduled maintenance window to minimize disruption.
+6. Debrief — The context provided cuts off before the debrief step is fully described. [Source: business_continuity_report.pdf, page 2]
+
+If you want, I can also summarize when the BCP is activated and who the key roles are.
+
+Sources:
+  1. business_continuity_report.pdf — Page 1
+  2. business_continuity_report.pdf — Page 2
+  3. business_continuity_report.pdf — Page 3
+
+Enter your question: What security controls are required for remote access?
+Top matching chunks:
+
+[1] information_security_policy.pdf, page 2 (distance: 0.6286)
+    SECTION 3: ACCESS CONTROL 3.1 Principle of Least Privilege Access to systems and data is granted strictly according to the principle of least privilege. Employees are granted only the access required to perform their current role, and access must be reviewed by the employee's manager at least every ...
+
+[2] information_security_policy.pdf, page 2 (distance: 0.8317)
+    4.1 VPN Requirements Remote access to internal Company systems is permitted only through the corporate VPN with MFA enforced at connection time. Split tunneling is disabled by default on Company-managed VPN clients. 4.2 Endpoint Requirements Devices used for remote access must have Company-managed e...
+
+[3] information_security_policy.pdf, page 1 (distance: 0.8999)
+    a) Minimum length of 14 characters for standard user accounts and 20 characters for privileged/administrative accounts. b) Passwords must include at least three of the following four character types: uppercase letters, lowercase letters, numbers, and special characters. c) Passwords must not reuse a...
+
+Answer:
+Remote access to internal Company systems is permitted only through the corporate VPN with MFA enforced at connection time. [Source: information_security_policy.pdf, page 2]
+
+Required remote-access endpoint controls:
+- Company-managed EDR software installed
+- Full-disk encryption enabled
+- Screen lock set to activate after no more than 10 minutes of inactivity [Source: information_security_policy.pdf, page 2]
+
+Prohibited practices include:
+- Bypassing VPN, MFA, or endpoint security controls
+- Using personal, unmanaged devices except through the Company-approved secure browser portal for limited, read-only use cases
+- Using unapproved remote desktop software
+- Connecting from public or untrusted Wi-Fi without the VPN active [Source: information_security_policy.pdf, page 2]
+
+Sources:
+  1. information_security_policy.pdf — Page 1
+  2. information_security_policy.pdf — Page 2
+
+Enter your question: What is the return policy for customers?
+Top matching chunks:
+
+[1] customer_support_faq.pdf, page 1 (distance: 1.0356)
+    SHOPEASE ONLINE STORE Customer Support FAQ Q: What is your return policy? A: We offer a 30-day return policy for all unopened items. Products must be returned in original packaging with proof of purchase. Q: Do you offer international shipping? A: Yes, we ship internationally to over 50 countries. D...
+
+[2] customer_support_faq.pdf, page 1 (distance: 1.2818)
+    A: Yes, all electronic items come with a 1-year manufacturer warranty. Please check the individual product page for warranty specifics. Q: Can I track my order? A: Yes, once your order is shipped, you will receive a tracking link via email and SMS. Q: What should I do if I receive a damaged product?...
+
+[3] employee_policy.pdf, page 3 (distance: 1.3673)
+    6.2 Serious Misconduct Serious misconduct, including deliberate disclosure of Confidential Information to unauthorized parties, accessing client data without a legitimate business reason, or circumventing security controls, will normally result in immediate suspension pending investigation and may l...
+
+Answer:
+The return policy is a 30-day return policy for all unopened items. Items must be returned in original packaging with proof of purchase. [Source: customer_support_faq.pdf, page 1]
+
+Sources:
+  1. customer_support_faq.pdf — Page 1
+  2. employee_policy.pdf — Page 3
+
+Enter your question: exit
+Exiting.
+(.venv) PS C:\Users\User\Desktop\TEST3\Syed_Omar_Zarir_RAG_Project (1)>

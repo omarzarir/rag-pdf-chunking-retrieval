@@ -1,0 +1,135 @@
+NORTHBRIDGE FINANCIAL SERVICES
+IT OPERATIONS AND BUSINESS CONTINUITY REPORT
+Version 1.8 — Effective June 2026
+
+SECTION 1: PURPOSE
+
+This report documents Northbridge Financial Services' business continuity and disaster
+recovery (BC/DR) posture for its IT operations. It describes the recovery objectives,
+responsibilities, and procedures used to maintain critical services during a disruption,
+and complements the Information Security Policy's incident response procedure.
+
+SECTION 2: BUSINESS IMPACT ANALYSIS SUMMARY
+
+2.1 Critical Systems
+The following systems have been classified as critical, meaning an outage of more than 4
+hours would materially affect client service or regulatory obligations:
+  - Core banking and transaction processing platform
+  - Client-facing web and mobile applications
+  - Payment gateway integrations
+  - Identity and access management (IAM) systems
+  - Email and internal collaboration platform
+
+2.2 Recovery Objectives
+Recovery Time Objective (RTO) and Recovery Point Objective (RPO) targets by system tier:
+
+  Tier 1 (Critical): RTO 4 hours, RPO 15 minutes
+  Tier 2 (Important): RTO 24 hours, RPO 4 hours
+  Tier 3 (Standard): RTO 72 hours, RPO 24 hours
+
+The core banking platform and IAM systems are designated Tier 1. Internal reporting tools and
+non-client-facing analytics dashboards are designated Tier 3.
+
+SECTION 3: BUSINESS CONTINUITY PROCEDURE
+
+3.1 Activation
+The Business Continuity Plan (BCP) is activated by the Crisis Management Team (CMT) upon
+declaration of a qualifying disruption, which includes: a Tier 1 system outage exceeding 30
+minutes, loss of access to a primary office location, or a confirmed security incident with
+operational impact as defined in the Information Security Policy.
+
+3.2 Crisis Management Team Roles
+  - Incident Commander: coordinates the overall response and is the single point of
+    decision-making authority during activation.
+  - IT Recovery Lead: directs technical recovery actions and liaises with infrastructure
+    and cloud providers.
+  - Communications Lead: manages internal employee communication and external client/
+    regulator communication, in coordination with Legal.
+  - Compliance Liaison: ensures regulatory notification obligations are tracked and met.
+
+3.3 Business Continuity Procedure Steps
+The Company's business continuity procedure follows these steps once the BCP is activated:
+  1. Assess — the IT Recovery Lead and Incident Commander assess scope and confirm the
+     affected systems and estimated recovery timeline.
+  2. Notify — the Communications Lead notifies affected employees, and where applicable,
+     clients and regulators, following pre-approved communication templates.
+  3. Failover — critical systems fail over to the secondary data center or cloud region
+     according to documented runbooks, prioritizing Tier 1 systems first.
+  4. Operate — the organization operates from the secondary site or reduced-capacity mode,
+     with manual workarounds activated for processes that cannot fail over automatically.
+  5. Restore — once the primary site or system is verified safe and stable, services are
+     failed back during a scheduled maintenance window to minimize disruption.
+  6. Debrief — the CMT conducts a post-event review within 10 business days, documenting
+     what worked, what did not, and updates to the BCP.
+
+3.4 Alternate Work Arrangements
+If a primary office location becomes unavailable, employees are directed to work remotely in
+accordance with the remote work security requirements defined in the Information Security
+Policy, including mandatory VPN and MFA use.
+
+SECTION 4: DATA BACKUP AND RECOVERY
+
+4.1 Backup Schedule
+Tier 1 systems are backed up continuously via database replication with a secondary standby
+instance, in addition to nightly full backups retained for 35 days. Tier 2 and Tier 3 systems
+are backed up nightly, with weekly full backups retained for 90 days.
+
+4.2 Backup Testing
+Recovery from backup is tested quarterly for Tier 1 systems and semi-annually for Tier 2 and
+Tier 3 systems. Test results are documented and reviewed by the IT Recovery Lead, and any
+failures trigger a remediation plan with a defined owner and deadline.
+
+4.3 Offsite and Immutable Storage
+Backup data is replicated to a geographically separate region and a portion is retained in
+immutable, write-once storage to protect against ransomware that attempts to encrypt or
+delete backup data.
+
+SECTION 5: DISASTER RECOVERY INFRASTRUCTURE
+
+5.1 Secondary Data Center
+The Company maintains a secondary data center in a separate seismic and power grid zone from
+the primary facility. The secondary site is maintained in a warm-standby configuration for
+Tier 1 systems, allowing failover within the 4-hour RTO.
+
+5.2 Cloud Redundancy
+Cloud-hosted services use multi-availability-zone deployments as a baseline, with multi-region
+failover configured for Tier 1 workloads. Infrastructure-as-code templates are used to rebuild
+environments consistently in a recovery scenario.
+
+SECTION 6: COMMUNICATION PLAN DURING DISRUPTIONS
+
+6.1 Internal Communication
+Employees are notified of an active BCP activation through the emergency notification system,
+which sends alerts via SMS, email, and the corporate mobile app simultaneously, since any one
+channel may be affected by the disruption.
+
+6.2 Client and Regulatory Communication
+Client-facing status updates are published to the Company status page and, where the
+disruption affects client transactions, communicated directly per the client notification
+procedures maintained by Compliance. Regulatory notifications follow the timelines and
+procedures described in the Information Security Policy's incident response section.
+
+SECTION 7: TESTING AND MAINTENANCE
+
+7.1 Tabletop Exercises
+The CMT conducts a tabletop exercise twice per year, simulating scenarios such as a ransomware
+attack, a data center outage, and loss of a primary office location.
+
+7.2 Full Failover Test
+A full failover test of Tier 1 systems to the secondary data center is conducted annually
+during a scheduled low-traffic maintenance window, with client communication issued in
+advance.
+
+7.3 Plan Review
+This report and the underlying BCP runbooks are reviewed at least annually, and immediately
+following any activation, material infrastructure change, or significant finding from a
+tabletop exercise.
+
+SECTION 8: ROLES AND RESPONSIBILITIES SUMMARY
+
+All employees are expected to know how to reach the emergency notification system and to
+follow instructions issued by the Crisis Management Team during an activation. Department
+heads are responsible for maintaining an up-to-date list of critical personnel and their
+contact details for their area.
+
+END OF DOCUMENT — IT Operations and Business Continuity Report v1.8

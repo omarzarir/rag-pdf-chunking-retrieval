@@ -1,0 +1,14 @@
+RAG PDF Retrieval Pipeline -- Chunking Metrics
+================================================
+Documents loaded:    4
+Pages processed:     11
+Total chunks:        29
+Average chunk size:  832.2 characters
+Minimum chunk size:  50 characters
+Maximum chunk size:  997 characters
+
+Chunks per source:
+  - business_continuity_report.pdf: 9
+  - customer_support_faq.pdf: 2
+  - employee_policy.pdf: 8
+  - information_security_policy.pdf: 10
